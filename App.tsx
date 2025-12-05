@@ -7,6 +7,7 @@ import theme from "src/theme";
 import {ActivityIndicator, StatusBar } from "react-native";
 import { Loading } from "@components/Loading";
 import { NewGroup } from "@screens/NewGroup";
+import { Players } from "@screens/Players";
 
 
 
@@ -22,7 +23,8 @@ export default function App() {
       translucent
       />
       {/* { fontsLoaded ? <Groups/> : <Loading />} */}
-        { fontsLoaded ? <NewGroup/> : <Loading />}
+        {/* { fontsLoaded ? <NewGroup/> : <Loading />} */}
+         { fontsLoaded ? <Players/> : <Loading />}
     </ThemeProvider>
   );
 }
