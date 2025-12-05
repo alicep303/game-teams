@@ -6,7 +6,7 @@ import { Highlight } from "@components/Highlight";
 import { GroupCard } from "@components/GroupCard";
 
 import { Container} from "./styles";
-import { ListEmpy } from "@components/ListEmpty";
+import { ListEmpty } from "@components/ListEmpty";
 import { Button } from "@components/Button";
 
 
@@ -25,7 +25,7 @@ export function Groups(){
 
            )}
            ListEmptyComponent={() =>(
-            <ListEmpy  message="cadastre a primeira turma"/>
+            <ListEmpty  message="cadastre a primeira turma"/>
            )}
            />
 
