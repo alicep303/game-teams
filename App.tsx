@@ -5,7 +5,7 @@ import { Groups } from "@screens/Groups";
 
 import theme from "src/theme";
 import {ActivityIndicator, StatusBar } from "react-native";
-import { Loading } from "@components/loading";
+import { Loading } from "@components/Loading";
 
 
 
