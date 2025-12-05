@@ -13,7 +13,10 @@ width: 46px;
 height: 55px;
 `
 
-export const BackIcon = styled(CaretLeftIcon)
+export const BackIcon = styled(CaretLeftIcon).attrs(({ theme }) => ({
+    size: 32,
+    color: theme.COLORS.WHITE
+}))``
 
 export const BackButtom = styled.TouchableOpacity`
 flex: 1;
