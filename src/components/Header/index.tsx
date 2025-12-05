@@ -2,12 +2,20 @@ import { BackButtom, BackIcon, Container, Logo } from "./styles";
 
 import logoGame from '@assets/Logo.png'
 
-export function Header(){
+type Props = {
+    showBackButton?: boolean
+}
+
+export function Header({showBackButton = false} : Props){
     return(
     <Container>
-        <BackButtom>
+        {
+            showBackButton &&
+            <BackButtom>
             <BackIcon/>
-        </BackButtom>
+         </BackButtom>
+        }
+        
         <Logo source={logoGame}/>
     </Container>
     )
