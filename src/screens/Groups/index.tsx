@@ -7,6 +7,7 @@ import { GroupCard } from "@components/GroupCard";
 
 import { Container} from "./styles";
 import { ListEmpy } from "@components/ListEmpty";
+import { Button } from "@components/Button";
 
 
 export function Groups(){
@@ -25,10 +26,10 @@ export function Groups(){
            )}
            ListEmptyComponent={() =>(
             <ListEmpy  message="cadastre a primeira turma"/>
-           )
-           }
-           
+           )}
            />
+
+           <Button title="Criar nova turma"/>
            
         </Container>
     )

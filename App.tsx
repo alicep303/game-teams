@@ -6,6 +6,7 @@ import { Groups } from "@screens/Groups";
 import theme from "src/theme";
 import {ActivityIndicator, StatusBar } from "react-native";
 import { Loading } from "@components/Loading";
+import { NewGroup } from "@screens/NewGroup";
 
 
 
@@ -20,7 +21,8 @@ export default function App() {
       backgroundColor="transparent"
       translucent
       />
-      { fontsLoaded ? <Groups/> : <Loading />}
+      {/* { fontsLoaded ? <Groups/> : <Loading />} */}
+        { fontsLoaded ? <NewGroup/> : <Loading />}
     </ThemeProvider>
   );
 }
