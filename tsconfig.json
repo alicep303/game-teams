@@ -3,24 +3,24 @@
   "compilerOptions": {
     "strict": true,
     "baseUrl": "./",
-    "paths":{
+    "paths": {
       "@assets/*":[
         "./src/assets/*"
       ],
-        "@components/*":[
+      "@components/*":[
         "./src/components/*"
       ],
-        "@routes/*":[
+      "@routes/*":[
         "./src/routes/*"
       ],
-        "@screens/*":[
+      "@screens/*":[
         "./src/screens/*"
       ],
-        "@storage/*":[
-        "./src/storage/*"
-      ],
-        "@utils/*":[
+      "@utils/*":[
         "./src/utils/*"
+      ],
+      "@storage/*":[
+        "./src/storage/*"
       ]
     }
   }
